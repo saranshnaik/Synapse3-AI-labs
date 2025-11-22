@@ -1,0 +1,8 @@
+metric,value
+num_neurons,100.0
+num_weights,4950.0
+trained_patterns_demo,10.0
+hd_before_noise,25.0
+hd_after_recall,4.0
+eight_rook_energy,60.0
+tsp_total_dist,2.8011437468594327
